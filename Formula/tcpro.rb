@@ -1,8 +1,8 @@
 class Tcpro < Formula
   desc "Terminal video editor for coding agents"
   homepage "https://github.com/DareDev256/terminal-video-editor"
-  url "https://github.com/DareDev256/terminal-video-editor/releases/download/v0.14.1/tcpro-macos-arm64.tar.gz"
-  sha256 "eb692427bc84523fb4965583b90cf11750fa0d561e6c66d4b8eb301fbdadb754"
+  url "https://github.com/DareDev256/terminal-video-editor/releases/download/v0.15.0/tcpro-macos-arm64.tar.gz"
+  sha256 "ee8c11e6ba4377bea58a4985a04376e911ed7da590fc1efca2566e728700d157"
   license "MIT"
 
   depends_on arch: :arm64
